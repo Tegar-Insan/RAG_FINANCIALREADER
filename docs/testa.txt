@@ -1,0 +1,42 @@
+Tesla, Inc.
+===========
+Tesla, Inc. is an American multinational automotive and clean energy company headquartered in Austin, Texas. The company designs, manufactures, and sells battery electric vehicles (BEVs), stationary battery energy storage devices from home to grid-scale, solar panels and solar roof tiles, and related products and services. Its main operations include its automotive division, which produces the Model S, Model 3, Model X, Model Y, Cybertruck, and Tesla Semi, and its energy generation and storage division, which produces the Powerwall, Powerpack, and Megapack.
+
+Key Information
+---------------
+Company type: Public
+Traded as: Nasdaq: TSLA
+Industry: Automotive, Energy storage, Energy production
+Founded: July 1, 2003 (San Carlos, California, U.S.)
+Founders: Martin Eberhard, Marc Tarpenning
+Headquarters: Austin, Texas, U.S.
+Key people: Elon Musk (CEO), Robyn Denholm (Chairwoman), Zachary Kirkhorn (former CFO), Vaibhav Taneja (CFO)
+
+Overview
+--------
+Tesla is one of the world's most valuable companies and, as of 2023, is the world's most valuable automaker. In 2023, the company led the battery electric vehicle market, with a significant share of global sales. The company has a global network of "Gigafactories" for vehicle and battery production, including facilities in Nevada, New York, Shanghai, Berlin, and Texas. 
+
+Beyond vehicles, Tesla's energy division is a major global installer of solar power systems and one of the largest global suppliers of battery energy storage systems, with deployments scaling into the gigawatt-hours. The company is also heavily invested in artificial intelligence, developing the "Full Self-Driving" (FSD) advanced driver-assistance system, supercomputers like Dojo, and humanoid robots such as Tesla Optimus.
+
+History
+-------
+Founding and Early Years (2003–2008)
+Tesla Motors was incorporated in July 2003 by Martin Eberhard and Marc Tarpenning. The founders were influenced by the EV1 recall by General Motors and sought to build a compelling electric sports car. Ian Wright joined as the third employee. In February 2004, the company raised $7.5 million in Series A funding, with Elon Musk contributing $6.5 million. Musk became the chairman of the board of directors and the largest shareholder. JB Straubel joined the company in May 2004. A lawsuit settlement in 2009 allowed Eberhard, Tarpenning, Wright, Musk, and Straubel to all call themselves co-founders.
+
+The First Vehicles (2008–2015)
+Tesla's first car, the Roadster, began regular production in 2008. It was the first highway-legal serial production all-electric car to use lithium-ion battery cells. In 2010, Tesla went public on the NASDAQ exchange, becoming the first American car company to do so since Ford in 1956.
+
+The company launched the Model S luxury sedan in 2012, which became the first electric car to top the monthly sales ranking in any country. This was followed by the Model X luxury SUV in 2015, featuring distinctive "falcon-wing" doors. During this period, Tesla also began deploying its Supercharger network to enable long-distance travel for its vehicles.
+
+Mass Market Expansion (2016–Present)
+In 2017, Tesla launched the Model 3, a more affordable four-door sedan aimed at the mass market. After overcoming significant production challenges, the Model 3 became the world's all-time best-selling plug-in electric car. The company followed this with the Model Y, a compact crossover SUV, in 2020. The Model Y became immensely popular, eventually becoming the best-selling vehicle worldwide across all fuel types in 2023.
+
+In 2021, Tesla's market capitalization reached $1 trillion, the sixth company to do so in US history. 
+
+Recent Developments
+-------------------
+In late 2023, Tesla officially began deliveries of the Cybertruck, an angular, stainless steel electric pickup truck, after years of delays following its 2019 announcement. 
+
+Tesla has also continued to expand its Supercharger network globally, and in 2023 and 2024, several major rival automakers (including Ford, GM, Rivian, and Volvo) agreed to adopt Tesla's North American Charging Standard (NACS) for their future vehicles in North America.
+
+The company is actively developing Tesla Optimus (also known as Tesla Bot), a general-purpose bipedal humanoid robot designed to perform tasks that are unsafe, repetitive, or boring for humans. Development and demonstrations have been ongoing into 2024 and beyond.

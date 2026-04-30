@@ -1,0 +1,310 @@
+BAKER HUGHES COMPANY
+Source: https://en.wikipedia.org/wiki/Baker_Hughes
+================================================================================
+
+COMPANY OVERVIEW
+----------------------------------------
+Formerly Known As:
+  - Baker Hughes Incorporated (1987-2017)
+  - Baker Hughes, a GE Company (2017-2019)
+
+Company Type:     Public
+Traded As:        Nasdaq: BKR (Class A); Nasdaq-100 component; S&P 500 component
+ISIN:             US05722G1004
+Industry:         Petroleum industry
+Predecessors:     Hughes Tool Company; Baker Oil Tool Company
+Founded:          1908 (as Hughes Tool Company); 1987 (as Baker Hughes)
+Headquarters:     Houston, Texas, U.S. (co-headquartered in London, UK)
+Key People:       Lorenzo Simonelli (Chairman & CEO)
+Website:          bakerhughes.com
+
+FINANCIALS (2025)
+----------------------------------------
+Revenue:          US$27.7 billion
+Operating Income: US$2.97 billion
+Net Income:       US$2.59 billion
+Total Assets:     US$40.9 billion
+Total Equity:     US$18.8 billion
+Employees:        ~56,000
+
+================================================================================
+ABOUT THE COMPANY
+================================================================================
+
+Baker Hughes Company is an American global energy technology company
+co-headquartered in Houston, Texas and London, UK. As one of the world largest
+oil field services, industrial and energy technology companies, it provides
+products and services to the oil and gas industry for exploration and production,
+as well as other energy and industrial applications. It operates in over 120
+countries, with facilities in Australia, Brazil, Singapore, Malaysia, India,
+Dubai, Saudi Arabia, Italy, Germany, Norway, the United Kingdom, Namibia,
+Nigeria and the United States.
+
+Baker Hughes manufactures equipment which can also be used for industrial
+applications such as hydrogen production, geothermal energy resources, enhanced
+geothermal, and carbon capture utilization and storage, as part of the energy
+transition.
+
+BUSINESS SEGMENTS
+----------------------------------------
+
+1. Oilfield Services and Equipment
+   Provides drilling, completion, production, intervention, subsea systems,
+   flexible pipes, and related services for petroleum and geothermal industries.
+
+2. Industrial and Energy Technology
+   Supplies equipment and services for mechanical drive, compression, power
+   generation, and measurement, as well as climate-related technologies such as
+   carbon capture, hydrogen, and emissions management.
+
+The company has acquired many legacy brands and businesses over the years,
+including Bently Nevada. Baker Hughes traces its roots to the 1987 merger of
+Hughes Tool Company and Baker Oil Tool Company and has subsequently grown via
+acquisitions.
+
+================================================================================
+HISTORY
+================================================================================
+
+HUGHES TOOL COMPANY (FOUNDED 1908)
+----------------------------------------
+
+The Hughes Tool Company was founded in 1908 by business partners Walter Benona
+Sharp and Howard R. Hughes, Sr., father of Howard Hughes, Jr. That year, Hughes,
+Sr. and Sharp developed the first two-cone drill bit, designed to enable rotary
+drilling in harder, deeper formations than was possible with earlier fishtail bits.
+
+They conducted two secret tests on a drilling rig in Goose Creek, Texas. Each
+time, Hughes asked the drilling crew to leave the rig floor, pulled the bit from
+a locked wooden box, and then his associates ran the bit into the hole. The drill
+pipe twisted off on the first test, but the second was extremely successful.
+
+Following these successful drill bit tests, the partners founded the Sharp-Hughes
+Tool Company in 1909. The first shop to manufacture the bit occupied a 20-foot by
+40-foot rented space. On August 10, 1909, the United States Patent and Trademark
+Office granted a patent to Hughes.
+
+After Walter Sharp died in 1912, Hughes purchased his half of the business. The
+company was renamed Hughes Tool Company in 1915, and Hughes, Jr. inherited it
+after his father death in 1924. In 1933, the company introduced the Tricone drill
+bit.
+
+Through the 1950s and 1960s, Hughes Tool Company remained private. Managers in
+Houston such as Fred W. Ayers and Maynard Ellsworth Montrose kept the company
+growing through technical innovation and international expansion.
+
+Key milestones:
+  - 1958: Engineering and Research Laboratory enlarged; specialized instruments
+          added (direct reading spectrometer, x-ray diffractometer, etc.)
+  - 1959: Introduced self-lubricating, sealed bearing rock bits
+  - 1960: Introduced first comprehensive guides to efficient drilling practices
+  - 1964: X-Line rock bits introduced (new cutting structure + hydraulic jets)
+  - 1978: Acquired Brown Oil Tools (founded 1929; patented first liner hanger 1937)
+  - 1979: Acquired Oil Base Inc. (OBI); renamed Hughes Drilling Fluids in 1982
+
+Oil Base Inc. (OBI) was founded by George Miller in 1942. In 1949, OBI introduced
+Black Magic SFT, a drilling fluid additive to free stuck pipe, still sold today.
+
+
+BAKER OIL TOOLS (FOUNDED 1913)
+----------------------------------------
+
+Reuben C. Baker (1872-1957) was a farm boy who never advanced in school beyond
+the third grade. He followed his brother Aaron Alphonso Baker into the oil
+business. In 1895, he got a job in a California oilfield driving a horse team to
+haul oil for drillers. One year later, he became a drilling contractor.
+
+In July 1907, he was granted a U.S. patent for a casing shoe that enabled
+drillers to efficiently run casing and cement it in oil wells. The casing shoe
+revolutionized cable tool drilling by ensuring the uninterrupted flow of oil
+through the bottom of the casing in the well.
+
+Key milestones:
+  - 1913: Founded Baker Casing Shoe Company
+  - 1920s: Expanded nationally and internationally; expanded to Houston
+  - 1928: Renamed to Baker Oil Tools, Inc.
+  - 1937: Patented the first liner hanger
+  - 1942: Introduced the Model D Packer (multiple completions in same well)
+  - 1943: Earned the Army-Navy E Flag for wartime manufacturing contributions
+  - 1956: Baker retired; succeeded by Ted Sutter; Baker died weeks later at age 85
+  - 1962: Acquired Pressure Services
+  - 1963: Acquired Kobe (hydraulic systems for oil well pumping)
+  - 1964: E.H. Hubie Clark succeeded Sutter; became first BH chairman in 1987
+  - 1970: Acquired Lynes, Inc. (liner hangers and completion equipment)
+  - 1971: Acquired Milchem for ~$20M in stock (drilling fluids provider)
+  - 1972: Acquired EXLOG (Exploration Logging Company), mud logging leader
+  - 1975: Acquired Reed Tool Company for $120M in stock
+  - 1976: Became Baker International Corporation
+  - 1978: Introduced the Bakerline casing liner hanger
+  - 1985: Acquired Newpark Resources drilling fluids division; merged with Milchem
+          to form Milpark; introduced FlexLock Liner Hanger
+  - 1987: Brown liner hanger technology merged into Baker Oil Tools
+  - 1992: Introduced ZXP Liner Top Packer with expandable metal seals
+  - 1994: Introduced multilateral completion systems
+
+Reuben C. Baker received more than 150 patents despite only three years of formal
+education.
+
+Milchem History:
+  In 1931, Max B. Miller formed The Milwhite Company using white clay as a
+  weighting material for drilling mud. In 1963, acquired Aquaness; in 1964 the
+  combination became Milchem.
+
+EXLOG History:
+  Founded in 1952 in Sacramento, California by Vern C. Jones. Had 800 employees
+  at time of acquisition by Hughes in 1972.
+
+
+THE 1987 MERGER -- FORMATION OF BAKER HUGHES
+----------------------------------------
+
+As a result of the 1980s oil glut, Baker International merged with Hughes Tool
+Company in a $728 million stock transaction in 1987 to form Baker Hughes
+Incorporated.
+
+The merger required Baker to enter into a consent decree to divest Reed Tool
+Company, Reed Singapore, and its Baker Lift division. Hughes attempted to
+terminate the agreement; however, Baker sued for $1 billion and Hughes
+shareholders voted overwhelmingly to complete the transaction.
+
+
+POST-MERGER GROWTH AND ACQUISITIONS
+----------------------------------------
+
+  - 1989: Bird Machine Company ($47.5M), Vetco Services ($37M), EDECO
+          Petroleum Services ($12.1M)
+  - 1990: Eastman Christensen ($600M); Tracor Holdings instrumentation ($93.7M);
+          Chemlink ($136M); sold Totco division to NOV Inc. ($41M)
+  - 1992: Teleco Oilfield Services from Sonat ($200M) -- introduced world first
+          MWD tool in 1978; ~1,300 employees
+  - 1993: Formed Baker Hughes INTEQ by combining five oilfield divisions
+  - 1997: Petrolite ($693M stock); Drilex ($109M stock)
+  - 1998: Western Rock Bit Company ($30.8M); Western Atlas ($5.5B stock +
+          $700M debt assumed) on August 10, 1998
+  - 2001: OCRE (Scotland) Ltd.; introduced largest fracking proppants vessel in
+          Gulf of Mexico (named after Howard R. Hughes Sr.)
+  - 2003: Cornerstone Pipeline Inspection Group
+  - 2006: Nova Technology Corporation ($70M); sold WesternGeco stake ($2.4B)
+  - 2010: Re-acquired BJ Services (April 28); JOA Oil & Gas BV (October)
+  - 2019: Sold Reciprocating Compression division to Arcline Investment Management
+  - 2020: Compact Carbon Capture (Nov); Aramco JV for non-metallic materials at
+          King Salman Energy Park (Dec); sold Sand Springs facility (Sep)
+  - 2021: ARMS Reliability; licensed mixed-salt carbon capture tech from SRI
+          International; JV with Akastor ASA/MHWirth AS for drilling services
+  - 2022: Altus Intervention (Mar); sold Russian operations (Aug); Quest
+          Integrity from Team Inc. for $279M (Nov)
+  - 2025: Chart Industries acquisition announced for $13.6B (Jul)
+
+Eastman Christensen Background:
+  - 1929: H. John Eastman introduced controlled directional drilling in
+          Huntington Beach, California
+  - 1934: Eastman Whipstock Inc. founded; drilled world first relief well,
+          Conroe, Texas
+  - 1957: Frank Christensen opened Christensen Diamond Products plant in
+          Celle, Germany
+  - 1977: Introduced the Navi-Drill line of downhole drilling motors
+  - 1978: Norton Co. acquired (renamed Norton Christensen)
+  - 1986: Eastman Whipstock merged with Norton Christensen = Eastman Christensen
+  - 1990: Baker Hughes acquired from Norton Abrasives ($550M); combined with
+          Hughes Tools to form Hughes Christensen
+
+Hughes Christensen Innovations:
+  - 1993: AR-Series PDC bits (anti-whirl; up to 100% more penetration, 4x bit life)
+  - 1995: Gold Series PDC line (reduced friction, lower energy per rock removal)
+  - 1996: ChipMaster PDCs; Genesis HCM bits with EZSteer depth-of-cut control
+
+Western Atlas Background:
+  - 1994: Divested from Litton Industries
+  - 1995: Acquired 50% of PetroAlliance Services Company
+  - 1997 (May): Acquired Sungroup Energy Services
+  - 1997 (Q4): Acquired Geosignal, Seismic Resources, ParaMagnetic Logging,
+               and Heartland Kingfisher
+  - 1998: Acquired by Baker Hughes for $5.5B; also blocked Halliburton takeover
+
+WesternGeco:
+  - 2000: Baker Hughes merged Western Geophysical with Schlumberger Geco to
+          form WesternGeco
+  - 2006: Baker Hughes sold its 30% share to Schlumberger for $2.4B
+
+BJ Services:
+  - 1990: Baker Hughes sold 71% stake via IPO
+  - 2010: Re-acquired April 28
+  - 2017: Majority interest sold to private equity to gain approval for GE merger
+
+Petrolite:
+  Formed in 1930 from merger of Tret-O-Lite and Petroleum Rectifying Company of
+  California (PETRECO). Acquired by Baker Hughes in 1997 for $693M in stock.
+
+================================================================================
+NOTABLE EVENTS
+================================================================================
+
+FOREIGN CORRUPT PRACTICES ACT VIOLATION (2007)
+----------------------------------------
+
+In April 2007, the company pleaded guilty in U.S. federal court to violations of
+the Foreign Corrupt Practices Act (FCPA) and agreed to pay $44.1 million in
+fines and penalties for making $4.1 million in commission payments between 2001
+and 2003 that resulted in an oil-services contract in the Karachaganak Field in
+Kazakhstan.
+
+
+NORWEGIAN LABOR STRIKE (2012)
+----------------------------------------
+
+On June 11, 2012, during annual trade union negotiations, 114 Baker Hughes
+employees were called to a strike action that would have affected over a dozen
+installations. On June 18, 2012, the strike was called off after the parties
+agreed to a new collective agreement.
+
+
+FAILED HALLIBURTON MERGER (2014-2016)
+----------------------------------------
+
+In November 2014, the company agreed to a merger with Halliburton valued at
+$34.6 billion -- which would have been the largest merger in the history of the
+petroleum industry. Both boards and stockholders approved it; however, on
+April 6, 2016, the U.S. Department of Justice sued to block the transaction due
+to competition concerns. On May 1, 2016, the companies terminated the merger.
+
+
+GE MERGER (2017)
+----------------------------------------
+
+In July 2017, the company merged with GE Oil and Gas. The company sold a 53.3%
+stake in its hydraulic fracturing and cementing business to CSL Capital Management
+and Goldman Sachs West Street Energy Partners for $325 million. GE planned to
+divest its stake by 2023; by year-end 2021, GE retained ~11.4%.
+
+
+CARBON EMISSIONS PLEDGE (2019)
+----------------------------------------
+
+In January 2019, Baker Hughes pledged to reduce CO2 equivalent emissions by 50%
+by 2030, and 100% by 2050 from a 2012 baseline.
+
+
+BORG CO2 COLLABORATION (2021)
+----------------------------------------
+
+In June 2021, Baker Hughes signed a memorandum of understanding with Borg CO2 to
+develop carbon capture, liquefaction, and transportation technologies on a
+waste-to-energy plant in Sarpsborg, Norway.
+
+
+RUSSIA EXIT (2022)
+----------------------------------------
+
+In August 2022, following the 2022 Russian invasion of Ukraine, the company
+agreed to sell its operations in Russia to local management.
+
+
+CHART INDUSTRIES ACQUISITION (2025)
+----------------------------------------
+
+In July 2025, Baker Hughes announced it was acquiring Chart Industries for
+$13.6 billion.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

@@ -1,0 +1,68 @@
+Nvidia Corporation
+==================
+Nvidia Corporation (/ɛnˈvɪdiə/ en-VID-ee-ə) is an American technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for data science, high-performance computing, video games, and mobile and automotive applications. Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia has been widely described as a Big Tech company.
+
+Key Information
+---------------
+Company type: Public
+Traded as: Nasdaq: NVDA
+Industry: Semiconductors
+Founded: April 5, 1993 (Sunnyvale, California, US)
+Founders: Jensen Huang, Chris Malachowsky, Curtis Priem
+Headquarters: Santa Clara, California, US
+Key people: Jensen Huang (president and CEO), Bill Dally (chief scientist)
+Revenue: US$215.9 billion (FY26)
+Operating income: US$130.4 billion (FY26)
+Net income: US$120.1 billion (FY26)
+Number of employees: 42,000 (FY26)
+
+Overview
+--------
+Originally focused on GPUs for video games, Nvidia broadened their use into other markets, including artificial intelligence (AI), professional visualization, and supercomputing. The company's product lines include GeForce GPUs for gaming and creative workloads, and professional GPUs for edge computing, scientific research, and industrial applications. As of the first quarter of 2025, Nvidia held a 92% share of the discrete desktop and laptop GPU market.
+
+In the early 2000s, the company invested over a billion dollars to develop CUDA, a software platform and API that enabled GPUs to run massively parallel programs for a broad range of compute-intensive applications. As a result, as of 2025, Nvidia controlled more than 80% of the market for GPUs used in training and deploying AI models, and provided chips for over 75% of the world's TOP500 supercomputers. The company has also expanded into gaming hardware and services, with products such as the Shield Portable, Shield Tablet, and Shield TV, and operates the GeForce Now cloud gaming service. Furthermore, it has developed the Tegra line of mobile processors for smartphones, tablets, and automotive infotainment systems.
+
+In 2023, Nvidia became the seventh U.S. company to reach a US$1 trillion valuation. In 2025, driven by soaring global demand for AI data center hardware in the midst of the AI boom, Nvidia became the first company in the world to surpass US$4 trillion and US$5 trillion in market capitalization. For its strength, size and market capitalization, Nvidia has been selected as one of Bloomberg's "Magnificent Seven".
+
+History
+-------
+Founding
+Nvidia was founded on April 5, 1993, by Jensen Huang, a Taiwanese-American electrical engineer who was previously the director of CoreWare at LSI Logic and a microprocessor designer at AMD; Chris Malachowsky, an engineer who worked at Sun Microsystems; and Curtis Priem, who was previously a senior staff engineer and graphics chip designer at IBM and Sun Microsystems. In late 1992, the three men agreed to start the company in a meeting at a Denny's roadside diner on Berryessa Road in East San Jose.
+
+The three co-founders envisioned graphics-based processing as the best trajectory for tackling challenges that had eluded general-purpose computing methods. As Huang later explained: "We also observed that video games were simultaneously one of the most computationally challenging problems and would have incredibly high sales volume... Video games was our killer app — a flywheel to reach large markets funding huge R&D to solve massive computational problems."
+
+With $40,000 in the bank, the company was born. The company subsequently received $20 million of venture capital funding from Sequoia Capital, Sutter Hill Ventures, and others. Both Priem and Huang have taken credit for coming up with the name Nvidia, from "invidia", the Latin word for "envy".
+
+First graphics accelerator
+Nvidia's first graphics accelerator, the NV1, was designed to process quadrilateral primitives. However, when Microsoft introduced the DirectX platform, it chose not to support any other graphics software and announced that its Direct3D API would exclusively support triangles. As a result, the NV1 failed to gain traction in the market.
+
+In 1996, Huang laid off more than half of Nvidia's employees—reducing headcount from 100 to 40—and focused the company's remaining resources on developing a graphics accelerator product optimized for processing triangle primitives: the RIVA 128. By the time the RIVA 128 was released in August 1997, Nvidia had only enough money left for one month's payroll. Nvidia sold about a million RIVA 128 units within four months, and used the revenue to fund development of its next generation of products. In 1998, the release of the RIVA TNT helped solidify Nvidia's reputation as a leader in graphics technology.
+
+Public company
+Nvidia went public on January 22, 1999. In late 1999, Nvidia released the GeForce 256 (NV10), its first product expressly marketed as a GPU, which was most notable for introducing onboard transformation and lighting (T&L) to consumer-level 3D hardware. Because its products were performing well, Nvidia won the contract to develop the graphics hardware for Microsoft's Xbox game console. In December 2000, Nvidia reached an agreement to acquire the intellectual assets of its one-time rival 3dfx. 
+
+Recent Developments (2020-2026)
+-------------------------------
+In May 2020, Nvidia developed an open-source ventilator to address the shortage resulting from the global coronavirus pandemic. On May 14, 2020, Nvidia officially announced its Ampere GPU microarchitecture and the Nvidia A100 GPU accelerator.
+
+In September 2020, Nvidia announced that it would buy Arm from SoftBank Group for $40 billion, subject to the usual scrutiny. However, in August 2021, the proposed takeover of Arm was stalled after the UK's Competition and Markets Authority raised significant competition concerns, and the deal was eventually abandoned in early February 2022 because of significant regulatory challenges.
+
+Following United States Department of Commerce regulations which placed an embargo on exports to China of advanced microchips, which went into effect in October 2022, Nvidia saw its data center chip added to the export control list. The next month, the company unveiled a new advanced chip in China, called the A800 GPU, that met the export control rules.
+
+In 2023, Nvidia's H100 GPUs were in such demand that even other tech giants were beholden to how Nvidia allocated supply.
+
+On March 1, 2024, Nvidia became the third company in the history of the United States to close with a market capitalization in excess of $2 trillion. Nvidia needed only 180 days to get to $2 trillion from $1 trillion. On March 18, Nvidia announced its new AI chip and microarchitecture Blackwell.
+
+The company became the world's most valuable, surpassing Microsoft and Apple, on June 18, 2024, after its market capitalization exceeded $3.3 trillion.
+
+In October 2024, Nvidia introduced a family of open-source multimodal large language models called NVLM 1.0, which features a flagship version with 72 billion parameters.
+
+In November 2024, the company was added to the Dow Jones Industrial Average. Morgan Stanley reported that "the entire 2025 production" of all of Nvidia's Blackwell chips was "already sold out".
+
+As of January 7, 2025, Nvidia's $3.66 trillion market cap was worth more than double of the combined value of AMD, ARM, Broadcom, and Intel.
+
+In January 2025, Nvidia saw the largest one-day loss in market capitalization for a U.S. company in history at $600 billion. This was due to DeepSeek, a Chinese AI startup that developed an advanced AI model at a lower cost and computing power. 
+
+On April 7, 2025, Nvidia released the Llama-3.1-Nemotron-Ultra-253B-v1 reasoning large language model, under the Nvidia Open Model License.
+
+On May 28, 2025, Nvidia's second-quarter revenue forecast fell short of market estimates due to U.S. export restrictions impacting AI chip sales to China, yet the company's stock rose 5% as investors remained optimistic about long-term AI demand.
